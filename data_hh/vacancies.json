@@ -1,0 +1,332 @@
+[
+    {
+        "vacancy_id": "130156316",
+        "vacancy_name": "Менеджер проектов",
+        "address": "Москва",
+        "employer_id": "2180",
+        "employer_name": "Ozon",
+        "salary_from": null,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/130156316"
+    },
+    {
+        "vacancy_id": "130084742",
+        "vacancy_name": "Менеджер по маркетинговым коммуникациям (отдел спонсорства и спецпроектов)",
+        "address": "Москва",
+        "employer_id": "2180",
+        "employer_name": "Ozon",
+        "salary_from": null,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/130084742"
+    },
+    {
+        "vacancy_id": "130093310",
+        "vacancy_name": "Специалист удалённой поддержки клиентов Ozon",
+        "address": null,
+        "employer_id": "2180",
+        "employer_name": "Ozon",
+        "salary_from": 27100,
+        "salary_to": 70000,
+        "vacancy_url": "https://hh.ru/vacancy/130093310"
+    },
+    {
+        "vacancy_id": "130141283",
+        "vacancy_name": "Руководитель отдела по организации корпоративных мероприятий",
+        "address": "Москва",
+        "employer_id": "49357",
+        "employer_name": "МАГНИТ, Розничная сеть",
+        "salary_from": null,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/130141283"
+    },
+    {
+        "vacancy_id": "129994967",
+        "vacancy_name": "Менеджер по документообороту (оформление курьеров)",
+        "address": "Архангельск",
+        "employer_id": "49357",
+        "employer_name": "МАГНИТ, Розничная сеть",
+        "salary_from": 75000,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/129994967"
+    },
+    {
+        "vacancy_id": "130140129",
+        "vacancy_name": "Data Scientist",
+        "address": "Москва",
+        "employer_id": "49357",
+        "employer_name": "МАГНИТ, Розничная сеть",
+        "salary_from": null,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/130140129"
+    },
+    {
+        "vacancy_id": "129592566",
+        "vacancy_name": "Менеджер по обработке входящих заявок",
+        "address": "Москва",
+        "employer_id": "127256",
+        "employer_name": "СИНЕРГИЯ",
+        "salary_from": 110000,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/129592566"
+    },
+    {
+        "vacancy_id": "130047343",
+        "vacancy_name": "Руководитель штаба / Региональный Представитель (г. Ижевск)",
+        "address": "Ижевск",
+        "employer_id": "127256",
+        "employer_name": "СИНЕРГИЯ",
+        "salary_from": 100000,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/130047343"
+    },
+    {
+        "vacancy_id": "130084506",
+        "vacancy_name": "Ночной руководитель отдела продаж",
+        "address": null,
+        "employer_id": "127256",
+        "employer_name": "СИНЕРГИЯ",
+        "salary_from": 200000,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/130084506"
+    },
+    {
+        "vacancy_id": "130153069",
+        "vacancy_name": "Финансовый аналитик (направления Операции и продажи)",
+        "address": "г Москва",
+        "employer_id": "1942336",
+        "employer_name": "Перекрёсток",
+        "salary_from": null,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/130153069"
+    },
+    {
+        "vacancy_id": "130127361",
+        "vacancy_name": "Менеджер по аренде",
+        "address": null,
+        "employer_id": "1942336",
+        "employer_name": "Перекрёсток",
+        "salary_from": null,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/130127361"
+    },
+    {
+        "vacancy_id": "130022527",
+        "vacancy_name": "Руководитель проектов экспансии",
+        "address": "г Москва",
+        "employer_id": "1942336",
+        "employer_name": "Перекрёсток",
+        "salary_from": null,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/130022527"
+    },
+    {
+        "vacancy_id": "130081502",
+        "vacancy_name": "Ведущий менеджер проектов",
+        "address": "Москва",
+        "employer_id": "4716984",
+        "employer_name": "X5 Digital",
+        "salary_from": null,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/130081502"
+    },
+    {
+        "vacancy_id": "129289729",
+        "vacancy_name": "Бренд-менеджер",
+        "address": "Москва",
+        "employer_id": "4716984",
+        "employer_name": "X5 Digital",
+        "salary_from": null,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/129289729"
+    },
+    {
+        "vacancy_id": "130118569",
+        "vacancy_name": "Куратор курьерской доставки",
+        "address": "посёлок Парголово",
+        "employer_id": "4716984",
+        "employer_name": "X5 Digital",
+        "salary_from": 75000,
+        "salary_to": 105000,
+        "vacancy_url": "https://hh.ru/vacancy/130118569"
+    },
+    {
+        "vacancy_id": "130033565",
+        "vacancy_name": "Помощник руководителя",
+        "address": null,
+        "employer_id": "2476133",
+        "employer_name": "ЭКСПРЕСС",
+        "salary_from": 60000,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/130033565"
+    },
+    {
+        "vacancy_id": "130012724",
+        "vacancy_name": "Программист",
+        "address": "Москва",
+        "employer_id": "2476133",
+        "employer_name": "ЭКСПРЕСС",
+        "salary_from": 120000,
+        "salary_to": 130000,
+        "vacancy_url": "https://hh.ru/vacancy/130012724"
+    },
+    {
+        "vacancy_id": "130110907",
+        "vacancy_name": "Охранник-водитель на автомобиль сопровождения",
+        "address": "Москва",
+        "employer_id": "2476133",
+        "employer_name": "ЭКСПРЕСС",
+        "salary_from": 150000,
+        "salary_to": 160000,
+        "vacancy_url": "https://hh.ru/vacancy/130110907"
+    },
+    {
+        "vacancy_id": "130078959",
+        "vacancy_name": "Личный ассистент (Family office)",
+        "address": "Москва",
+        "employer_id": "80",
+        "employer_name": "Альфа-Банк",
+        "salary_from": 250000,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/130078959"
+    },
+    {
+        "vacancy_id": "129927915",
+        "vacancy_name": "Event-менеджер",
+        "address": null,
+        "employer_id": "80",
+        "employer_name": "Альфа-Банк",
+        "salary_from": null,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/129927915"
+    },
+    {
+        "vacancy_id": "129965729",
+        "vacancy_name": "Стажёр аналитик данных в управление по аналитике продаж",
+        "address": null,
+        "employer_id": "80",
+        "employer_name": "Альфа-Банк",
+        "salary_from": null,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/129965729"
+    },
+    {
+        "vacancy_id": "129496640",
+        "vacancy_name": "Клиентский менеджер чаты",
+        "address": "Омск",
+        "employer_id": "3529",
+        "employer_name": "СБЕР",
+        "salary_from": 68000,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/129496640"
+    },
+    {
+        "vacancy_id": "129167025",
+        "vacancy_name": "Специалист по разметке данных, г. Пенза",
+        "address": null,
+        "employer_id": "3529",
+        "employer_name": "СБЕР",
+        "salary_from": 59000,
+        "salary_to": 76000,
+        "vacancy_url": "https://hh.ru/vacancy/129167025"
+    },
+    {
+        "vacancy_id": "130142497",
+        "vacancy_name": "Специалист по разметке данных",
+        "address": null,
+        "employer_id": "3529",
+        "employer_name": "СБЕР",
+        "salary_from": 64000,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/130142497"
+    },
+    {
+        "vacancy_id": "129475741",
+        "vacancy_name": "IT менеджер",
+        "address": "Москва",
+        "employer_id": "6093775",
+        "employer_name": "Aston",
+        "salary_from": 120000,
+        "salary_to": 170000,
+        "vacancy_url": "https://hh.ru/vacancy/129475741"
+    },
+    {
+        "vacancy_id": "130126389",
+        "vacancy_name": "Project Manager",
+        "address": "Минск",
+        "employer_id": "6093775",
+        "employer_name": "Aston",
+        "salary_from": null,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/130126389"
+    },
+    {
+        "vacancy_id": "130134251",
+        "vacancy_name": "System Analyst / Системный аналитик",
+        "address": null,
+        "employer_id": "6093775",
+        "employer_name": "Aston",
+        "salary_from": null,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/130134251"
+    },
+    {
+        "vacancy_id": "121796677",
+        "vacancy_name": "Ассистент менеджера по работе с китайскими клиентами",
+        "address": "Москва",
+        "employer_id": "3345",
+        "employer_name": "Bellerage",
+        "salary_from": null,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/121796677"
+    },
+    {
+        "vacancy_id": "130001351",
+        "vacancy_name": "Главный бухгалтер с функциями финансового менеджера",
+        "address": "Москва",
+        "employer_id": "3345",
+        "employer_name": "Bellerage",
+        "salary_from": null,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/130001351"
+    },
+    {
+        "vacancy_id": "83458023",
+        "vacancy_name": "Стажер в отдел финансового аутсорсинга и консалтинга",
+        "address": "Москва",
+        "employer_id": "3345",
+        "employer_name": "Bellerage",
+        "salary_from": null,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/83458023"
+    },
+    {
+        "vacancy_id": "130119919",
+        "vacancy_name": "PR Эксперт Дирекции маркетинговых коммуникаций Департамента транзакционного бизнеса",
+        "address": "Москва",
+        "employer_id": "4181",
+        "employer_name": "Банк ВТБ (ПАО)",
+        "salary_from": null,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/130119919"
+    },
+    {
+        "vacancy_id": "130138319",
+        "vacancy_name": "Эксперт группы подбора персонала (Team leader)",
+        "address": "Самара",
+        "employer_id": "4181",
+        "employer_name": "Банк ВТБ (ПАО)",
+        "salary_from": null,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/130138319"
+    },
+    {
+        "vacancy_id": "130107904",
+        "vacancy_name": "Специалист по делопроизводству",
+        "address": "Красноярск",
+        "employer_id": "4181",
+        "employer_name": "Банк ВТБ (ПАО)",
+        "salary_from": null,
+        "salary_to": null,
+        "vacancy_url": "https://hh.ru/vacancy/130107904"
+    }
+]

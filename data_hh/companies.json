@@ -1,0 +1,68 @@
+[
+    {
+        "company_id": "2180",
+        "company_name": "Ozon",
+        "open_vacancies": 3671,
+        "area": "Москва"
+    },
+    {
+        "company_id": "49357",
+        "company_name": "МАГНИТ, Розничная сеть",
+        "open_vacancies": 13963,
+        "area": "Краснодар"
+    },
+    {
+        "company_id": "127256",
+        "company_name": "СИНЕРГИЯ",
+        "open_vacancies": 462,
+        "area": "Москва"
+    },
+    {
+        "company_id": "1942336",
+        "company_name": "Перекрёсток",
+        "open_vacancies": 5315,
+        "area": "Москва"
+    },
+    {
+        "company_id": "4716984",
+        "company_name": "X5 Digital",
+        "open_vacancies": 4543,
+        "area": "Москва"
+    },
+    {
+        "company_id": "2476133",
+        "company_name": "ЭКСПРЕСС",
+        "open_vacancies": 1159,
+        "area": "Тула"
+    },
+    {
+        "company_id": "80",
+        "company_name": "Альфа-Банк",
+        "open_vacancies": 2999,
+        "area": "Москва"
+    },
+    {
+        "company_id": "3529",
+        "company_name": "СБЕР",
+        "open_vacancies": 3598,
+        "area": "Москва"
+    },
+    {
+        "company_id": "6093775",
+        "company_name": "Aston",
+        "open_vacancies": 120,
+        "area": "Москва"
+    },
+    {
+        "company_id": "3345",
+        "company_name": "Bellerage",
+        "open_vacancies": 40,
+        "area": "Москва"
+    },
+    {
+        "company_id": "4181",
+        "company_name": "Банк ВТБ (ПАО)",
+        "open_vacancies": 2878,
+        "area": "Москва"
+    }
+]
