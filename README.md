@@ -69,4 +69,4 @@ poetry run python main.py
 Была проделана корректировка проекта при помощи линтеров: 
     •flake8 
     •black
-    •isort.
+    •isort
