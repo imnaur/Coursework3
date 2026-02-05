@@ -1,5 +1,7 @@
 import configparser
+
 import psycopg2
+
 
 def create_db():
     """Создание базы данных."""
@@ -13,7 +15,7 @@ def create_db():
         database=db["database"],
         user=db["user"],
         password=db["password"],
-)
+    )
     conn.autocommit = True
     cursor = conn.cursor()
     cursor.execute(f"SELECT 1 FROM pg_database WHERE datname = '{db['database']}';")
@@ -27,6 +29,7 @@ def create_db():
         print(f"База {db['database']} уже существует.")
     cursor.close()
     conn.close()
+
 
 def create_tables():
     """Создание таблиц для компаний и вакансий в базе данных."""
@@ -42,16 +45,18 @@ def create_tables():
         password=db["password"],
     )
     cursor = conn.cursor()
-#Создаем таблицу компаний
+    # Создаем таблицу компаний
     cursor.execute(
         """
         CREATE TABLE IF NOT EXISTS companies (
         company_id INTEGER PRIMARY KEY,
         company_name VARCHAR NOT NULL,
         area TEXT);
-    """)
-# Создаем таблицу вакансий
-    cursor.execute("""
+    """
+    )
+    # Создаем таблицу вакансий
+    cursor.execute(
+        """
     CREATE TABLE IF NOT EXISTS vacancies (
         vacancy_id INTEGER PRIMARY KEY,
         vacancy_name TEXT NOT NULL,
@@ -60,15 +65,16 @@ def create_tables():
         vacancy_url TEXT,
         employer_id INTEGER REFERENCES companies(company_id)
     );
-    """)
+    """
+    )
     conn.commit()
     cursor.close()
     conn.close()
     print("Таблицы companies и vacancies созданы.")
 
 
-
 # Заполнение таблиц данными
+
 
 def insert_companies_json(companies):
     """Внедрение JSON файла компаний в соответствующую таблицу."""
@@ -76,11 +82,7 @@ def insert_companies_json(companies):
     config.read("config.ini")
     db = config["postgres"]
     conn = psycopg2.connect(
-        host=db["host"],
-        port=db["port"],
-        database=db["database"],
-        user=db["user"],
-        password=db["password"]
+        host=db["host"], port=db["port"], database=db["database"], user=db["user"], password=db["password"]
     )
     cursor = conn.cursor()
     for company in companies:
@@ -89,11 +91,7 @@ def insert_companies_json(companies):
             INSERT INTO companies (company_id, company_name, area)
             VALUES (%s, %s, %s)
             ON CONFLICT (company_id) DO NOTHING""",
-            (
-                int(company["company_id"]),
-                company["company_name"],
-                company["area"]
-            )
+            (int(company["company_id"]), company["company_name"], company["area"]),
         )
     conn.commit()
     cursor.close()
@@ -133,8 +131,8 @@ def insert_vacancies_json(vacancies):
                 int(vacancy["employer_id"]),
                 salary_from,
                 salary_to,
-                vacancy.get("vacancy_url")
-            )
+                vacancy.get("vacancy_url"),
+            ),
         )
 
     conn.commit()

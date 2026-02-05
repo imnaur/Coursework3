@@ -1,5 +1,6 @@
 from src.class_db_manager import DBManager
 
+
 def user_interface(db):
     """Функция для взаимодействия с пользователем."""
     db = DBManager()
@@ -37,4 +38,3 @@ def user_interface(db):
             break
         else:
             print("Неверная команда, попробуйте снова")
-
