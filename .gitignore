@@ -40,16 +40,16 @@ pip-delete-this-directory.txt
 #htmlcov/
 .tox/
 .nox/
-#.coverage
-#.coverage.*
+.coverage
+.coverage.*
 .cache
 nosetests.xml
-#coverage.xml
-#*.cover
-#*.py.cover
+coverage.xml
+*.cover
+*.py.cover
 .hypothesis/
 .pytest_cache/
-#cover/
+cover/
 
 # Translations
 *.mo
@@ -148,12 +148,12 @@ activemq-data/
 *.sage.py
 
 # Environments
-#.env
-#.envrc
-#.venv
-#env/
-#venv/
-#ENV/
+.env
+.envrc
+.venv
+env/
+venv/
+ENV/
 env.bak/
 venv.bak/
 
