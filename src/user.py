@@ -1,6 +1,7 @@
 from src.class_db_manager import DBManager
 
-def user_interface(db):
+
+def user_interface(db: DBManager) -> None:
     """Функция для взаимодействия с пользователем."""
     db = DBManager()
     print("\nПривет! Это база данных hh_db c компаниями и их вакансиями.\n")
@@ -24,7 +25,10 @@ def user_interface(db):
                 print(f"{vacancy} ({company}) — зарплата от {salary_from} до {salary_to}, ссылка: {url}")
         elif choice == "3":
             avg_salary = db.get_avg_salary()
-            print(f"Средняя зарплата по всем вакансиям: {avg_salary}")
+            if avg_salary is not None:
+                print(f"Средняя зарплата по всем вакансиям: {avg_salary:.2f}")
+            else:
+                print("Нет данных для расчёта средней зарплаты.")
         elif choice == "4":
             for company, vacancy, salary_from, salary_to, url in db.get_vacancies_with_higher_salary():
                 print(f"{vacancy} ({company}) — зарплата от {salary_from} до {salary_to}, ссылка: {url}")
@@ -37,4 +41,3 @@ def user_interface(db):
             break
         else:
             print("Неверная команда, попробуйте снова")
-
