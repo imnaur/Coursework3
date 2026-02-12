@@ -1,6 +1,4 @@
-import json
-from pathlib import Path
-
+from src.api import get_companies, get_vacancies
 from src.class_db_manager import DBManager
 from src.create_and_full_db import (
     create_db,
@@ -10,32 +8,26 @@ from src.create_and_full_db import (
 )
 from src.user import user_interface
 
-data_hh = Path(__file__).parent / "data_hh"
+company_ids = [2180, 49357, 127256, 1942336, 4716984, 2476133, 80, 3529, 6093775, 3345, 4181]
 
 
-def main():
+def main() -> None:
     """Главная функция, собирает все функции в единую основную."""
-    with open(data_hh / "vacancies.json", "r", encoding="utf-8") as f:
-        vacancies_data = json.load(f)
-
-    with open(data_hh / "companies.json", "r", encoding="utf-8") as f:
-        companies_data = json.load(f)
-
-    # Создаем базу данных
+    # 1 Создаем базу данных
     create_db()
     create_tables()
 
-    # Заполняем таблицы
+    # 2 Заполняем таблицы
+    companies_data = get_companies(company_ids)
+    vacancies_data = get_vacancies(company_ids)
+
+    # 3. Заполняем таблицы
     insert_companies_json(companies_data)
     insert_vacancies_json(vacancies_data)
 
-    # Работаем с классом DBManager
-
+    # 4. Запускаем пользовательский интерфейс
     db = DBManager()
-
-    # Взаимодействие с юзером
     user_interface(db)
-
     db.close()
 
 

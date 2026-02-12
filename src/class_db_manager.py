@@ -7,7 +7,7 @@ import psycopg2
 class DBManager:
     """Класс для работы с базой данных вакансий."""
 
-    def __init__(self):
+    def __init__(self) -> None:
         """Инициализация соединения с базой данных."""
         config = configparser.ConfigParser()
         config.read("config.ini")
@@ -45,7 +45,8 @@ class DBManager:
                 JOIN companies c ON v.employer_id = c.company_id;
             """
             )
-            return cur.fetchall()
+            rows = cur.fetchall()
+            return rows
 
     def get_avg_salary(self) -> Optional[float]:
         """Средняя зарплата по всем вакансиям (берем среднее по salary_from и salary_to, если есть)."""
@@ -57,7 +58,10 @@ class DBManager:
                 WHERE salary_from IS NOT NULL OR salary_to IS NOT NULL;
             """
             )
-            return cur.fetchone()[0]
+            result = cur.fetchone()
+            if result is not None and result[0] is not None:
+                return float(result[0])
+            return None
 
     def get_vacancies_with_higher_salary(self) -> List[Tuple[str, str, Optional[int], Optional[int], str]]:
         """Список вакансий с зарплатой выше средней."""
@@ -74,7 +78,7 @@ class DBManager:
             )
             return cursor.fetchall()
 
-    def get_vacancies_with_keyword(self, keyword) -> List[Tuple[str, str, Optional[int], Optional[int], str]]:
+    def get_vacancies_with_keyword(self, keyword: str) -> List[Tuple[str, str, Optional[int], Optional[int], str]]:
         """Список вакансий, в названии которых встречается ключевое слово."""
         with self.conn.cursor() as cursor:
             cursor.execute(
@@ -88,6 +92,6 @@ class DBManager:
             )
             return cursor.fetchall()
 
-    def close(self):
+    def close(self) -> None:
         """Остановка программы."""
         self.conn.close()

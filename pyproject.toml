@@ -8,7 +8,8 @@ authors = [
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "requests>=2.32.0,<3.0.0"
+    "requests>=2.32.0,<3.0.0",
+    "psycopg2 (>=2.9.11,<3.0.0)"
 ]
 
 
@@ -21,6 +22,7 @@ flake8 = "^7.3.0"
 isort = "^7.0.0"
 mypy = "^1.19.1"
 pytest = "^9.0.2"
+types-requests = "^2.32.4.20260107"
 
 [tool.black]
 line-length = 119
@@ -30,5 +32,14 @@ target-version = ['py38']
 profile = "black"
 
 [tool.mypy]
-python_version = 3.12
+python_version = 3.13
+show_error_codes = true
 ignore_missing_imports = true
+disallow_incomplete_defs = true
+disallow_untyped_defs = true
+warn_unused_ignores = true
+warn_no_return = false
+warn_unreachable = true
+no_implicit_optional = true
+allow_redefinition = true
+exclude_gitignore = true
